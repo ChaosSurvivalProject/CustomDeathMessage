@@ -1,3 +1,13 @@
+> # ⛔ 已停更 / DEPRECATED
+>
+> **本插件已停止更新，全部功能已合并至 [StarRealm](https://github.com/ChaosSurvivalProject/StarRealm)。**
+>
+> 原插件为残次品：逻辑全部耦合 Bukkit 监听器、零测试、TODO 大量未完成，且存在「无击杀者时 `{killer}` 占位符残留」等缺陷。StarRealm 已用「纯 Java 领域层 + Bukkit 适配层」重写并完善，补齐死亡彩蛋、伪装死因、主题文案、死亡统计/TOP 排行、摔落高度、死亡命令钩子等原 TODO，并纳入统一测试与持续维护。
+>
+> 请前往 👉 **https://github.com/ChaosSurvivalProject/StarRealm** 获取正式版本与生成物（`/death` 命令族，兼容 `/cdm`、`/customdeath` 别名）。
+>
+> ---
+
 > ## 星穹旅驿出品 · Chaos Survival Project
 > 
 > 本插件/模组由 **星穹旅驿（Chaos Survival Project）** 团队开发维护。
